@@ -34,6 +34,12 @@ TradingView Pine Script v6 指标与工具集合，由 **NeuNue** 开发维护�
 
 ---
 
+## 🤝 支持作者
+
+如果这些脚本对你有帮助，欢迎通过我的邀请码注册 [Binance](https://www.bsmkweb.cc/join?ref=XINYE888) 或 [OKX](https://www.topzhjdgxcb.com/join/XINYE888)，并获取 **20% 手续费折扣**。邀请码：`XINYE888`
+
+---
+
 ## 📄 开源协议
 
 本项目采用 [MIT License](LICENSE) 开源。
